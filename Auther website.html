@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rajendra Dattatraya Gaikwad | Author & Thought Leader</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--dark:#020617;
+--dark2:#0f172a;
+--gold:#d4af37;
+--text:#e5e7eb;
+--muted:#94a3b8;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:'Inter',sans-serif;
+background:linear-gradient(180deg,var(--dark2),var(--dark));
+color:var(--text);
+line-height:1.8;
+}
+section{max-width:1200px;margin:auto;padding:6rem 1.5rem}
+h1,h2,h3{font-family:'Playfair Display',serif}
+h2{text-align:center;font-size:2.9rem;margin-bottom:3rem}
+
+header{
+min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;
+background:linear-gradient(rgba(2,6,23,.85),rgba(2,6,23,.95)),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=80') center/cover;
+padding:2rem;
+}
+header img{width:220px;height:220px;border-radius:50%;object-fit:cover;border:6px solid var(--gold);box-shadow:0 30px 70px rgba(0,0,0,.7);margin-bottom:1.5rem}
+header h1{font-size:3.8rem}
+header h1 span{color:var(--gold)}
+header p{max-width:820px;margin:1.5rem auto 3rem;color:var(--muted);font-size:1.25rem}
+.cta{display:inline-block;padding:1rem 2.6rem;border-radius:35px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;margin:.4rem;transition:.35s}
+.cta:hover{background:var(--gold);color:#000}
+
+.about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:center}
+.about-grid img{width:100%;border-radius:30px;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.about-grid p{color:var(--muted);margin-bottom:1.3rem;font-size:1.05rem}
+
+.books{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:3rem}
+.book{background:rgba(255,255,255,.04);border-radius:30px;padding:3rem;border:1px solid rgba(255,255,255,.1)}
+.book img{width:100%;border-radius:20px;margin-bottom:2rem}
+.book h3{color:var(--gold);font-size:2.2rem;margin-bottom:1rem}
+.book ul{margin-left:1.3rem;color:var(--muted)}
+.book p{color:var(--muted);margin-bottom:1.2rem}
+
+.quiz-box{background:linear-gradient(135deg,#111827,#020617);border-radius:40px;padding:4rem 2rem;border:1px solid rgba(255,255,255,.12)}
+.quiz-q p{margin-bottom:.8rem}
+.quiz-q label{display:block;margin:.3rem 0;color:var(--muted)}
+button{padding:.9rem 2.2rem;border-radius:30px;border:1px solid var(--gold);background:none;color:var(--gold);cursor:pointer;margin-top:1.5rem}
+
+footer{background:#020617;text-align:center;padding:3rem 1rem;border-top:1px solid rgba(255,255,255,.1)}
+footer p{color:var(--muted)}
+
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}header h1{font-size:2.7rem}}
+</style>
+</head>
+<body>
+
+<header>
+<div>
+<img src="images/author.jpg" alt="Rajendra Dattatraya Gaikwad">
+<h1>Rajendra <span>Gaikwad</span></h1>
+<p>Author of transformational books that help individuals convert imperfection and challenges into lifelong strength, clarity, and leadership.</p>
+<a href="#books" class="cta">Explore Books</a>
+<a href="#assessment" class="cta">Know Your Personality</a>
+</div>
+</header>
+
+<section>
+<h2>About the Author</h2>
+<div class="about-grid">
+<img src="images/author-explain.jpg" alt="About the Author">
+<div>
+<p>Rajendra Dattatraya Gaikwad is an author and thinker shaped by real-world challenges, professional discipline, and lifelong learning.</p>
+<p>His philosophy emphasizes conscious growth, ethical leadership, and resilience through imperfection.</p>
+</div>
+</div>
+</section>
+
+<section id="books">
+<h2>Books</h2>
+<div class="books">
+<div class="book">
+<img src="images/book1.jpg">
+<h3>The Imperfect Path to Success</h3>
+<p>A reflective guide to accepting imperfection and building disciplined, meaningful success.</p>
+<a class="cta" href="https://www.amazon.in/Imperfect-Path-Success-Embrace-Celebrate/dp/9349883619" target="_blank">Buy on Amazon</a>
+</div>
+<div class="book">
+<img src="images/book2.jpg">
+<h3>The Power Hidden in the Challenge</h3>
+<p>A deep exploration of how challenges prepare individuals for resilience and leadership.</p>
+<a class="cta" href="https://www.amazon.in/Power-Hidden-Challenge-Perspective-Problems/dp/B0FMYMQPL7" target="_blank">Buy on Amazon</a>
+</div>
+</div>
+</section>
+
+<section id="assessment">
+<h2>Personality & Growth Assessment</h2>
+<p style="text-align:center;color:var(--muted);max-width:900px;margin:0 auto 3rem">Answer all 15 questions honestly.</p>
+<div class="quiz-box">
+<form id="quizForm"></form>
+<button onclick="submitQuiz()">Submit Assessment</button>
+<div id="result" style="margin-top:3rem;color:var(--gold)"></div>
+</div>
+</section>
+
+<footer>
+<h3>Rajendra Dattatraya Gaikwad</h3>
+<p>© 2025 | Author & Thought Leader</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+emailjs.init('YOUR_PUBLIC_KEY');
+
+const questionBank = [
+  ["When plans fail, you usually:",["Reflect and adjust","Feel frustrated","Avoid","Blame others"]],
+  ["Criticism makes you:",["Improve","Defend","Ignore","Feel discouraged"]],
+  ["Under pressure you:",["Stay calm","Rush","Delay","Panic"]],
+  ["Failure means:",["Learning","Pause","Loss","Fear"]],
+  ["Your goals are:",["Planned","Fast","Flexible","Unclear"]],
+  ["Repeated challenges make you:",["Stronger","Tired","Doubtful","Avoid"]],
+  ["Motivation comes from:",["Purpose","Rewards","Fear","Pressure"]],
+  ["Decision style:",["Thoughtful","Impulsive","Avoided","Dependent"]],
+  ["Learning habit:",["Daily","Occasional","Rare","Never"]],
+  ["Discipline is:",["Essential","Optional","Restrictive","Unnecessary"]],
+  ["Uncertainty makes you:",["Patient","Anxious","Passive","Avoidant"]],
+  ["Responsibility:",["Own it","Share","Avoid","Delay"]],
+  ["Stress control:",["Strong","Moderate","Weak","Unstable"]],
+  ["Growth belief:",["Lifelong","Situational","Optional","Exhausting"]],
+  ["After setbacks:",["Rebuild","Reflect","Blame","Quit"]]
+];
+
+const todaysQuestions = [...questionBank].sort(()=>Math.random()-0.5);
+const quizForm = document.getElementById("quizForm");
+quizForm.style.display="grid";
+quizForm.style.gridTemplateColumns="repeat(auto-fit,minmax(300px,1fr))";
+quizForm.style.gap="2rem";
+
+todaysQuestions.forEach((q,i)=>{
+  const d=document.createElement("div");
+  d.className="quiz-q";
+  d.innerHTML=`<p><strong>${i+1}. ${q[0]}</strong></p>`+
+    q[1].map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${o}</label>`).join("");
+  quizForm.appendChild(d);
+});
+
+function submitQuiz(){
+  let score=0, valid=true;
+  todaysQuestions.forEach((_,i)=>{
+    const opts=document.getElementsByName(`q${i}`);
+    let checked=false;
+    opts.forEach(o=>{if(o.checked){score+=parseInt(o.value);checked=true}});
+    if(!checked) valid=false;
+  });
+  if(!valid){document.getElementById("result").innerHTML="<p style='color:red'>Answer all questions.</p>";return;}
+  const email=prompt("Enter your email:");
+  if(!email||!email.includes("@")) return;
+  const type=score<15?"Analyst":score<30?"Builder":score<45?"Leader":"Visionary";
+  localStorage.setItem("assessmentHistory",JSON.stringify({date:new Date(),type,email}));
+  const resultHTML = `
+  <h3>${type}</h3>
+  <p><strong>Personality Traits:</strong> You demonstrate self-awareness, resilience, and a willingness to grow through experiences rather than avoid them.</p>
+  <p><strong>Mindset:</strong> Your mindset is oriented toward learning, responsibility, and long-term development instead of quick rewards.</p>
+  <p><strong>Future You:</strong> With this mindset, you are likely to become a calm, confident individual who can handle challenges, influence others positively, and build a meaningful, purpose-driven life.</p>
+  <hr style="margin:2rem 0;border-color:rgba(255,255,255,.2)">
+  <p><strong>Recommended Reading:</strong></p>
+  <p><a href="https://www.amazon.in/Imperfect-Path-Success-Embrace-Celebrate/dp/9349883619" target="_blank" style="color:var(--gold)">The Imperfect Path to Success</a></p>
+  <p><a href="https://www.amazon.in/Power-Hidden-Challenge-Perspective-Problems/dp/B0FMYMQPL7" target="_blank" style="color:var(--gold)">The Power Hidden in the Challenge</a></p>
+`;
+
+document.getElementById("result").innerHTML = resultHTML;
+
+emailjs.send('YOUR_SERVICE_ID','YOUR_TEMPLATE_ID',{
+  to_email: email,
+  personality: type,
+  message: `Personality Traits: Growth-oriented, reflective, resilient.\nMindset: Learning and responsibility driven.\nFuture You: Calm, confident, purpose-driven individual.\n\nExplore the books:\nThe Imperfect Path to Success: https://www.amazon.in/Imperfect-Path-Success-Embrace-Celebrate/dp/9349883619\nThe Power Hidden in the Challenge: https://www.amazon.in/Power-Hidden-Challenge-Perspective-Problems/dp/B0FMYMQPL7`
+});
+}
+</script>
+
+</body>
+</html>
